@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # FastMCP Authenticated API
 
 A Python FastMCP server that exposes REST API operations as MCP tools and resource templates, with optional OAuth2 bearer-token refresh and persistent refresh-token storage.
@@ -50,6 +49,3 @@ See the full setup, configuration, client examples, mock OAuth flow, testing ins
 cd fastmcp_authenticated_api
 pytest
 ```
-=======
-Running mcp server
->>>>>>> 26e5fe074549b1eb439bcdf6a1c6341d48754e5f
