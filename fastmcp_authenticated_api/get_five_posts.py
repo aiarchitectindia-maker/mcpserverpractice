@@ -1,9 +1,7 @@
 import asyncio
 import json
-
 from fastmcp import Client
 from server import mcp
-
 
 async def retrieve_five_posts() -> None:
     async with Client(mcp) as client:
